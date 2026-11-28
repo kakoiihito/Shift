@@ -42,6 +42,9 @@
   >   * Drag
   >   * Downforce/Lift
   >   * Aero Weighting/Balance Tuning
+  > * Sounds
+  >   * Engine
+  >   * Distance effects
   > * Example Assets 
   >   * Roadster Example Car
   >   * E30 Example Car 

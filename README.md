@@ -45,6 +45,8 @@
   > * Sounds
   >   * Engine
   >   * Distance effects
+  >   * Tire
+  >   * Collision 
   > * Example Assets 
   >   * Roadster Example Car
   >   * E30 Example Car 

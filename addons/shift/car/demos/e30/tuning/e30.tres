@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CarValues" format=3 uid="uid://sr43cpxi14ff"]
+
+[ext_resource type="AudioStream" uid="uid://gts86eapq011" path="res://addons/shift/car/demos/e30/sounds/crash.wav" id="1_1hmed"]
+[ext_resource type="Script" uid="uid://rj0v3jri7dxo" path="res://addons/shift/car/shared/resource_scripts/values.gd" id="1_6t1ix"]
+[ext_resource type="AudioStream" uid="uid://cbhyexonegkqw" path="res://addons/shift/car/demos/e30/sounds/loop_0.wav" id="1_od6sn"]
+[ext_resource type="Curve" uid="uid://bxmdtpkkmv41f" path="res://addons/shift/car/demos/e30/tuning/e30curve.tres" id="2_o2pox"]
+[ext_resource type="AudioStream" uid="uid://bgkllaghy3crw" path="res://addons/shift/car/demos/e30/sounds/tires_squal_loop.wav" id="2_t1hsm"]
+
+[resource]
+script = ExtResource("1_6t1ix")
+wheel_base = 2.57
+track = 1.4
+ride_frequency = [1.5, 1.5, 1.5, 1.5]
+max_compression = [0.2, 0.2, 0.2, 0.2]
+weight_distribution = [0.265, 0.265, 0.245, 0.245]
+damper_ratio = [0.4, 0.4, 0.4, 0.4]
+front_antiroll_bar_stiffness = 3500.0
+rear_antiroll_bar_stiffness = 1100.0
+max_tire_turn_angle = 37.5
+steering_wheel_travel = 720.0
+steering_ratio = 20.5
+max_brake_torque = 7000.0
+abs_rate_apply = 0.05
+abs_rate_release = 0.05
+current_tc_type = 1
+tc_slip_release = 0.05
+tc_slip_apply = 0.1
+tc_rate_release = 0.5
+max_torque = 230.0
+max_rpm = 6750.0
+idle_rpm = 850.0
+engine_inertia = 0.239
+friction_c0 = 2.0
+friction_c1 = 3.0
+friction_c2 = 4.0
+torque_curve = ExtResource("2_o2pox")
+center_diff_split = 0.0
+TBR = 0.0
+gear_ratio = [-3.46, 0.0, 3.71, 2.403, 1.681, 1.26, 1.0]
+final_drive = 3.25
+max_clutch_torque = 300.0
+wheel_radius = 0.303
+wheel_mass = 7.25
+wheel_inertia = 0.486
+main_collision_sound = ExtResource("1_1hmed")
+main_tire_sound = ExtResource("2_t1hsm")
+main_engine_sound = ExtResource("1_od6sn")
+sound_reference_rpm = 1000.0
+debug = false
